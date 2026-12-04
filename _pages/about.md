@@ -30,7 +30,7 @@ service: # list of service items shown below the news
   - Reviewer, ACM Transactions on Software Engineering and Methodology (TOSEM)
   - Volunteer & Presenter, OOPSLA 2026
   - Volunteer, Google LLVM Summit 2026
-  - Reviewer & Presenter, Google RC 2026
+  - Reviewer & Presenter, Google Research Conference 2026
 ---
 
 I am a Software Engineer at Google, working on large-scale TPU systems for LLM training and inference.
