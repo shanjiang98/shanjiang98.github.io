@@ -36,3 +36,8 @@ My research focuses on leveraging large language models for automated software e
 #### Service
 
 - Reviewer, ACM Transactions on Software Engineering and Methodology (TOSEM), 2026
+- Volunteer & Presenter, OOPSLA 2026
+- Presenter, MODELS 2026
+- Presenter, ICSE 2026
+- Volunteer, Google LLVM Summit 2026
+- Reviewer & Presenter, Google RC 2026
