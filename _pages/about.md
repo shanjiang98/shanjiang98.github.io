@@ -27,10 +27,8 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 
 service: # list of service items shown below the news
-  - Reviewer, ACM Transactions on Software Engineering and Methodology (TOSEM), 2026
+  - Reviewer, ACM Transactions on Software Engineering and Methodology (TOSEM)
   - Volunteer & Presenter, OOPSLA 2026
-  - Presenter, MODELS 2026
-  - Presenter, ICSE 2026
   - Volunteer, Google LLVM Summit 2026
   - Reviewer & Presenter, Google RC 2026
 ---
